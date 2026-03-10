@@ -1,0 +1,21 @@
+# core
+numpy
+tqdm
+
+# audio io
+librosa
+soundfile
+audioread
+scipy
+numba
+
+# detectors
+inaSpeechSegmenter
+tensorflow
+tensorflow-hub
+panns-inference
+
+
+thinksound
+soxr
+vggsounder

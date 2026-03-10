@@ -1,0 +1,14 @@
+{
+    "dataset_type": "multimodal_dir",
+
+    "test_datasets": [
+        {
+            "id": "klingfoley",
+            "path": "/workspace/KlingFoley/{L1_path}/{L2_path}",
+            "split_path": "/workspace/KlingFoley/{L1_path}/{L2_path}/video.txt"
+        }
+    ],
+    "random_crop": true,
+    "input_type": "prompt"
+}
+
